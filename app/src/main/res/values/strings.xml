@@ -1,0 +1,15 @@
+<resources>
+
+    <string name="app_name">Bank masr</string>
+    <string name="language">العربية</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="forgot">Forgot username/password?</string>
+    <string name="need_help">Need help? </string>
+    <string name="contact_us"> Contact us</string>
+    <string name="our_products">Our products</string>
+    <string name="exchange_rate">Exchange rate</string>
+    <string name="security_tips">Security tips</string>
+    <string name="nearest_branch">Nearest branch or ATM</string>
+</resources>
